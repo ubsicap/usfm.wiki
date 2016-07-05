@@ -3,3 +3,4 @@
 
 **Issue content fixes**
 * Review issues and add inter-issue links
+  * Cross reference "Support for explicit table cell spanning" proposals between USFM and USX
