@@ -1,0 +1,3 @@
+* [USFM / USX 3.0 Proposal Summary](https://docs.google.com/document/d/1tkg6n4RuepTKUCct7B-1vZfbH2wyg2kSCgeAPVrrFr4/edit) (Google Doc)
+* [USFM / USX 3.0 Word-Level Attributes and Linking Extensions](https://docs.google.com/document/d/1ejYmSqs_1EiVsZx83qXySOyeSSAAAAGQ8aN055tMaWw/edit) (Google Doc)
+* [USX 3.0 Support for Peripheral Content](https://docs.google.com/document/d/1alEWts7AANpNwidFyr8eE1RNMm-H9wBlqNJ2-tYcYaE/edit) (impacting USFM) (Google Doc)
